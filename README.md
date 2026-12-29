@@ -1,6 +1,6 @@
 # opengame-jam
 
-Enter a game in an OpenGame jam. Finds the open jams, their tracks and rules, checks the game against them, deploys one exact release, and enters it with the person's own answers, with opengame publish or on the deploy's page.
+Enter a game in an OpenGame jam or fest. Finds the ones that are open, with their theme, the genres they take, the categories they ask for and their rules, checks the game against them, and enters it with the person's own answers, with opengame publish, opengame jam enter or the deploy's page.
 
 It is one of the [OpenGame](https://opengame.io) agent skills, which teach a coding agent such
 as Claude Code, Codex, Cursor or OpenCode to build a browser game and put it online.
@@ -22,7 +22,7 @@ How the skills fit into making and shipping a game is at [docs.opengame.io](http
 
 ## Changes
 
-This is version 1.1.7. [CHANGELOG.md](CHANGELOG.md) lists what changed in each one.
+This is version 1.2.1. [CHANGELOG.md](CHANGELOG.md) lists what changed in each one.
 
 ## Issues
 
